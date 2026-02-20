@@ -1,27 +1,23 @@
 # Daslab
 
-**Set the scene. AI takes it from there.**
+Daslab builds tooling for running AI agents against real project context (repos, docs, data, and integrations).
 
-Daslab is the AI workspace where teams and agents collaborate around shared projects.
-Connect your tools, invite your team, and run AI jobs with shared context.
+## Platform
 
-[Website](https://daslab.dev) · [Integrations](https://daslab.dev/integrations) · [Docs](https://daslab.dev/docs)
+- iOS app (SwiftUI)
+- CLI (Rust)
+- API server (Bun + TypeScript)
+- Tool integrations via native providers and MCP
 
-## Why Daslab
+## Developer links
 
-- **Shared context, not chat threads**  
-  Set up a scene once with everything AI needs. Every conversation starts fully informed.
+- Website: https://daslab.dev
+- Docs: https://daslab.dev/docs
+- Jobs API: https://daslab.dev/docs/jobs-api
+- Self-hosting guide: https://daslab.dev/docs/self-hosting
+- Integrations index: https://daslab.dev/integrations
 
-- **Connected to your stack**  
-  Gmail, Google Sheets, Slack, GitHub, Postgres, and community MCP servers.
-
-- **Any model, no lock-in**  
-  Use Claude, GPT, Gemini, Llama, and more. Switch models anytime or let Daslab choose.
-
-- **Works everywhere**  
-  CLI available now, iOS app in TestFlight rollout, macOS app coming soon.
-
-## Get started (CLI)
+## CLI quickstart
 
 ```bash
 curl -fsSL https://releases.daslab.dev/install.sh | sh
@@ -29,7 +25,6 @@ daslab login
 daslab chat
 ```
 
-## Open source
+## Open source projects
 
-- [`openusd-mcp`](https://github.com/daslabhq/openusd-mcp) — MCP server for OpenUSD scenes
-- More: [github.com/daslabhq](https://github.com/daslabhq)
+- [`openusd-mcp`](https://github.com/daslabhq/openusd-mcp): MCP server for OpenUSD scenes
