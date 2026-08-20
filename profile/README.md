@@ -5,28 +5,11 @@ Daslab turns messy operational work into live scenes agents can understand. Each
 ## Links
 
 - Website: https://daslab.run
+- Download: https://daslab.run/download
 - Docs: https://daslab.run/docs
 - CLI and MCP: https://daslab.run/docs/cli
 - Integrations: https://daslab.run/integrations
 - Self-hosting: https://daslab.run/docs/self-hosting
-
-## Connect via MCP
-
-Add `https://daslab.run/mcp` as a custom connector in Claude, or from Claude Code:
-
-```bash
-claude mcp add --scope user --transport http daslab https://daslab.run/mcp
-```
-
-The [CLI and MCP docs](https://daslab.run/docs/cli) cover OAuth, API keys, and other clients.
-
-## CLI quickstart
-
-```bash
-curl -fsSL https://releases.daslab.dev/install.sh | sh
-daslab login
-daslab chat
-```
 
 ## Open source
 
